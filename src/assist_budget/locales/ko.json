@@ -100,7 +100,7 @@
   "demo_step_apply": "[4/5] 실제로 적용(가짜 서버에)",
   "demo_after_line": "      줄인 뒤: 시스템 프롬프트 {tokens} 토큰 = 창의 {pct}% -> {verdict}",
   "demo_step_undo": "[5/5] 저장해 둔 되돌리기 파일로 복구",
-  "demo_restored": "      복구 완료(restored): 가짜 Home Assistant 의 노출 엔티티 {count}개가 시작할 때와 똑같습니다",
+  "demo_restored": "      복구 완료(restored): 가짜 Home Assistant 의 노출 엔티티 {count}개가 시작할 때와 똑같습니다(프롬프트 목록에 들어가는 것은 {prompt}개, 스크립트·캘린더는 따로 도구로 제공되어 빠짐)",
   "demo_not_restored": "      복구되지 않음: 노출 상태가 처음과 다릅니다(버그입니다. 제보해 주세요)",
   "demo_next": "다음: assist-budget report <내 HA 설정 폴더> --ctx 8192",
 

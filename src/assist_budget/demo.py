@@ -96,7 +96,7 @@ def run_demo(ctx: int, lang: str, out: Emit, margin_pct: float = 10.0) -> int:
         if code:
             return code
         if ha.exposed == initially_exposed:
-            out(t("demo_restored", count=len(initially_exposed)))
+            out(t("demo_restored", count=len(initially_exposed), prompt=before["exposed"]))
         else:  # should never happen; say so instead of pretending
             out(t("demo_not_restored"))
             return 4

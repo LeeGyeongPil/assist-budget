@@ -100,7 +100,7 @@
   "demo_step_apply": "[4/5] Apply for real (against the fake)",
   "demo_after_line": "      after trimming: system prompt {tokens} tokens = {pct}% of the window -> {verdict}",
   "demo_step_undo": "[5/5] Undo with the saved undo file",
-  "demo_restored": "      restored: the fake Home Assistant exposes exactly the same {count} entities as at the start",
+  "demo_restored": "      restored: the fake Home Assistant exposes exactly the same {count} entities as at the start ({prompt} of them are listed in the prompt; scripts and calendars get their own tools instead)",
   "demo_not_restored": "      NOT restored: exposure differs from the start (this is a bug, please report it)",
   "demo_next": "Next: assist-budget report <your HA config folder> --ctx 8192",
 

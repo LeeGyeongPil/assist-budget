@@ -46,6 +46,8 @@ def test_demo_numbers_come_from_a_real_reconstruction(capsys):
     # the figures printed are the real ones for the bundled house, not canned text
     assert "207 exposed entities, system prompt 4,840 tokens = 118.2% of the window -> over" in out
     assert "restored: the fake Home Assistant exposes exactly the same" in out
+    assert "same 210 entities as at the start (207 of them are listed in the prompt; scripts and calendars get their own tools instead)" in out
+    assert "scripts" in out
 
 
 def test_demo_with_a_roomy_window_has_nothing_to_trim(capsys):
