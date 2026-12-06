@@ -26,7 +26,7 @@ uv run assist-budget --version
 ```
 
 ```text
-assist-budget 0.1.3
+assist-budget 0.1.4
 ```
 
 PyPI 에 올라가면 `pip install assist-budget` 도 됩니다. 정확한 토큰 계산(선택): `pip install 'assist-budget[tekken]'`, clone 해서 쓰면 `uv run --extra tekken assist-budget ...`.
@@ -62,7 +62,7 @@ Home Assistant 에는 아무것도 보내지 않았습니다. 적용하려면 --
 [5/5] 저장해 둔 되돌리기 파일로 복구
 복구: 엔티티 37개 중 37개를 복구합니다.
 엔티티 37개를 복구하고 Home Assistant 에서 확인했습니다.
-      복구 완료(restored): 가짜 Home Assistant 의 노출 엔티티 210개가 시작할 때와 똑같습니다
+      복구 완료(restored): 가짜 Home Assistant 의 노출 엔티티 210개가 시작할 때와 똑같습니다(프롬프트 목록에 들어가는 것은 207개, 스크립트·캘린더는 따로 도구로 제공되어 빠짐)
 ```
 
 (`...` 로 줄였습니다. 실제 출력에는 엔티티 목록이 나옵니다.) 실제 모드와 다른 점은 서버뿐입니다. `apply`·`undo` 는 내 Home Assistant 와 통신하며 토큰이 필요합니다.

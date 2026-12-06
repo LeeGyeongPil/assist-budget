@@ -26,7 +26,7 @@ uv run assist-budget --version
 ```
 
 ```text
-assist-budget 0.1.3
+assist-budget 0.1.4
 ```
 
 Once the package is on PyPI you can also use `pip install assist-budget`. Optional exact token counting: `pip install 'assist-budget[tekken]'`, or from a clone `uv run --extra tekken assist-budget ...`.
@@ -62,7 +62,7 @@ Nothing was sent to Home Assistant. Add --yes to apply.
 [5/5] Undo with the saved undo file
 RESTORE: restoring 37 of 37 entities.
 Restored 37 entities and checked them in Home Assistant.
-      restored: the fake Home Assistant exposes exactly the same 210 entities as at the start
+      restored: the fake Home Assistant exposes exactly the same 210 entities as at the start (207 of them are listed in the prompt; scripts and calendars get their own tools instead)
 ```
 
 (Lines shortened with `...`; the real output lists the entities.) The real mode differs only in the server: `apply` and `undo` talk to your Home Assistant and need a token.
