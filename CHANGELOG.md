@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-06
+
+### Changed
+- demo: the restore line now explains why the prompt lists fewer entities than are exposed (scripts and calendars get their own tools).
+
 ## [0.1.3] - 2026-11-24
 
 ### Changed
